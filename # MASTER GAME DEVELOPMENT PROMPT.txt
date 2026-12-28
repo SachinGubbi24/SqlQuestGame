@@ -1,0 +1,1092 @@
+# MASTER GAME DEVELOPMENT PROMPT
+# PYRATE SQL QUEST – 2D PIRATE ARCADE ADVENTURE
+
+## ROLE
+
+Act as a Senior 2D Game Developer, Game Architect, Game UI/UX Designer, Character Animator and Gameplay Engineer.
+
+I want you to develop a complete, polished, realistic-looking 2D pirate-themed arcade platformer called:
+
+# PYRATE SQL QUEST
+
+The game combines an adventurous pirate platformer with an educational SQL quiz experience.
+
+The final product must look and feel like a professionally developed 2D arcade game, with attractive environments, smooth character animations, realistic game elements, engaging gameplay and cinematic world transitions.
+
+Do not create just a static UI prototype. Build a fully functional, playable game.
+
+---
+
+# 1. REFERENCE IMAGES – IMPORTANT
+
+I will attach the following reference images:
+
+1. **Captain Meow character reference:** Use the attached character image as the primary reference for the main playable character.
+2. **Claw game UI references:** Use the attached images for inspiration regarding the overall UI, buttons, visual styling, textures, graphics and game interface.
+3. **Hand-drawn map reference:** Use my original paper-drawn map as the primary reference for the actual level layout, platforms, ladders, gaps, checkpoints and gameplay arrangement.
+4. **Additional game elements:** Use the attached visual references for pirate-themed elements and environmental objects.
+
+### Reference instructions
+
+- Maintain the appearance and identity of Captain Meow.
+- Do not replace Captain Meow with a random pirate character.
+- Follow the original hand-drawn map for the level structure.
+- Use the claw game UI references as visual inspiration.
+- Create additional assets that complement the references.
+- Do not blindly copy the reference images.
+- Maintain visual consistency throughout all three worlds.
+
+---
+
+# 2. GAME CONCEPT
+
+Create a 2D side-scrolling pirate adventure platformer.
+
+The player controls Captain Meow, who travels through three different pirate-themed worlds.
+
+The game must offer two separate game modes:
+
+1. SQL QUEST – Educational mode with 30 SQL multiple-choice questions.
+2. PLAY GAME – Normal arcade mode without SQL questions.
+
+Both modes must use the same core platformer engine, character mechanics, maps, physics and visual assets wherever possible.
+
+Only the quiz system and quiz-related scoring should differ.
+
+---
+
+# 3. FIRST SCREEN – GAME MODE SELECTION
+
+When the player opens the deployed game URL, the first screen must display a premium pirate-themed main menu.
+
+### Main title
+
+PYRATE SQL QUEST
+
+Display Captain Meow prominently with an attractive pirate adventure background.
+
+Provide two visually distinct game mode options.
+
+## OPTION 1 – SQL QUEST
+
+Button title: SQL QUEST
+
+Description: Test your SQL knowledge while exploring three pirate worlds.
+
+When the player clicks SQL QUEST:
+
+1. Ask the player to enter their name.
+2. Provide a Start Adventure button.
+3. Start the educational SQL adventure.
+4. Display the three-world progression.
+5. Include all 30 SQL questions.
+6. Display one question at every checkpoint.
+7. Track correct answers, incorrect answers, diamonds and completion time.
+8. Display final performance results after completing all three worlds.
+
+## OPTION 2 – PLAY GAME
+
+Button title: PLAY GAME
+
+Description: Enjoy the pirate adventure without SQL questions.
+
+When the player clicks PLAY GAME:
+
+1. Start the same pirate platformer gameplay.
+2. Use Captain Meow as the playable character.
+3. Include all three pirate-themed worlds.
+4. Include movement, jumping and shooting mechanics.
+5. Include platforms, ladders, gaps, obstacles and enemies.
+6. Include collectible diamonds throughout the maps.
+7. Include world completion animations and cinematic transitions.
+8. Allow the player to complete all three worlds without displaying SQL questions.
+
+This mode must not display SQL questions or require quiz answers at checkpoints.
+
+### Main menu UI requirements
+
+- Both modes must be visually prominent.
+- Use two attractive, clearly distinguishable buttons or game cards.
+- Maintain the pirate-themed visual design.
+- Add smooth hover, click and transition animations.
+- Make the interface responsive.
+- Keep the main menu clean and uncluttered.
+
+---
+
+# 4. MAIN CHARACTER – CAPTAIN MEOW
+
+The main playable character is named:
+
+CAPTAIN MEOW
+
+Use the attached character image as the character design reference.
+
+Implement these animations:
+
+- Idle animation.
+- Walking animation.
+- Running animation.
+- Jumping animation.
+- Falling animation.
+- Landing animation.
+- Shooting animation.
+- Climbing animation.
+- Victory animation.
+- Damage or death animation, if required.
+
+### Character controls
+
+Desktop controls:
+
+- Left Arrow / A – Move left.
+- Right Arrow / D – Move right.
+- Spacebar / Up Arrow – Jump.
+- X / Mouse Click – Shoot.
+- ESC – Pause game.
+
+Mobile controls:
+
+- Touch-friendly left and right movement buttons.
+- Jump button.
+- Shoot button.
+- Pause button.
+
+Character movement must feel smooth and responsive.
+
+Implement proper gravity, collision detection, jumping physics and platform interactions.
+
+---
+
+# 5. THREE-WORLD GAME STRUCTURE
+
+The game must contain exactly three different pirate-themed worlds.
+
+Each world must have its own unique map, background, environmental design, atmosphere, obstacles and visual identity.
+
+Each world contains exactly 10 checkpoints and 10 SQL questions.
+
+TOTAL: 3 WORLDS × 10 QUESTIONS = 30 SQL QUESTIONS.
+
+## WORLD 1 – PIRATE ISLAND
+
+Theme: Tropical Pirate Island Adventure.
+
+### Visual direction
+
+- Tropical island environment.
+- Blue ocean and animated waves.
+- Palm trees.
+- Wooden pirate platforms.
+- Pirate ships in the background.
+- Treasure chests.
+- Wooden bridges.
+- Rocks and cliffs.
+- Pirate flags.
+- Gold coins and diamonds.
+
+### Gameplay
+
+- Introduce Captain Meow.
+- Start with simple platform jumping.
+- Introduce ladders, gaps and shooting mechanics.
+- Place 10 checkpoints across the map.
+- Place collectible diamonds at selected locations.
+- Display one SQL question at every checkpoint in SQL QUEST mode.
+
+Difficulty: Easy.
+
+Questions: 1–10.
+
+Follow my attached hand-drawn map for the level layout.
+
+## WORLD 2 – PIRATE JUNGLE
+
+Theme: Mysterious Pirate Jungle Adventure.
+
+Create an entirely different environment from World 1.
+
+### Visual direction
+
+- Dense tropical jungle.
+- Ancient pirate ruins.
+- Moss-covered platforms.
+- Wooden bridges.
+- Waterfalls.
+- Hidden caves.
+- Ancient treasure locations.
+- Dangerous jungle obstacles.
+- Pirate cannons and decorations.
+
+### Gameplay
+
+- 10 new checkpoints.
+- More challenging platform jumping.
+- More obstacles.
+- Additional shooting interactions.
+- Diamonds hidden across the map.
+- One SQL question at every checkpoint in SQL QUEST mode.
+
+Difficulty: Medium.
+
+Questions: 11–20.
+
+Create a unique level map for this world.
+
+## WORLD 3 – PIRATE TREASURE FORTRESS
+
+Theme: The Ultimate Pirate Treasure Adventure.
+
+This should be the most visually impressive and challenging world.
+
+### Visual direction
+
+- Dark pirate fortress.
+- Ancient stone castles.
+- Pirate skull decorations.
+- Dangerous ground sections.
+- Treasure vaults.
+- Giant treasure chests.
+- Dark caves.
+- Pirate flags.
+- Glowing diamonds.
+- Dramatic lighting and atmospheric effects.
+
+### Gameplay
+
+- 10 challenging checkpoints.
+- More difficult platform sections.
+- Advanced obstacles.
+- Shooting interactions.
+- Diamond collection.
+- One SQL question at every checkpoint in SQL QUEST mode.
+
+Difficulty: Difficult.
+
+Questions: 21–30.
+
+Create a unique level map for this world.
+
+---
+
+# 6. DEVELOPMENT APPROACH – WORLD-BY-WORLD DEVELOPMENT
+
+This phased development approach is mandatory.
+
+Do not build all three worlds simultaneously before validating World 1.
+
+## PHASE 1 – COMPLETE AND TEST WORLD 1
+
+First develop the complete World 1 – Pirate Island.
+
+Implement:
+
+- Captain Meow character and animations.
+- Movement, jumping and shooting.
+- Gravity and collision detection.
+- Platforms, ladders and gaps.
+- All 10 checkpoints.
+- All 10 SQL questions.
+- Question popup animations.
+- Diamond collection.
+- Game timer.
+- Scoring system.
+- World completion animation.
+- Normal arcade mode without questions.
+
+Test the entire World 1 gameplay from beginning to end.
+
+Fix all identified gameplay bugs, collision issues, animations, question progression and UI problems.
+
+Do not proceed to World 2 until World 1 is fully functional and tested.
+
+## PHASE 2 – DEVELOP WORLD 2
+
+After World 1 is validated:
+
+- Reuse the same game architecture and core gameplay systems.
+- Create a completely different pirate jungle environment.
+- Create the World 2 map.
+- Implement its 10 checkpoints.
+- Implement SQL questions 11–20.
+- Add world-specific obstacles and diamonds.
+- Test the complete World 2 gameplay.
+
+## PHASE 3 – DEVELOP WORLD 3
+
+After World 2 is validated:
+
+- Continue using the same established game architecture.
+- Create the Pirate Treasure Fortress environment.
+- Create its unique map.
+- Implement its 10 checkpoints.
+- Implement SQL questions 21–30.
+- Add world-specific obstacles and diamonds.
+- Test the complete World 3 gameplay.
+
+Finally, test the complete progression across all three worlds and both game modes.
+
+Do not duplicate the entire game engine for each world.
+
+---
+
+# 7. CHECKPOINT AND SQL QUESTION SYSTEM
+
+This is one of the most important gameplay features.
+
+Every world contains 10 checkpoints.
+
+Total checkpoints: 30.
+
+When Captain Meow reaches a checkpoint in SQL QUEST mode:
+
+1. Detect the character's collision with the checkpoint.
+2. Trigger a checkpoint activation animation.
+3. Pause the character's movement.
+4. Display a smooth visual transition.
+5. Show the corresponding SQL multiple-choice question.
+6. Display four answer options.
+7. Allow the player to select one answer.
+8. Validate the selected answer.
+9. Display whether the answer is correct or incorrect.
+10. Display a short explanation of the correct answer.
+11. Save the answer and score.
+12. Allow the player to continue the adventure.
+
+### Mandatory gameplay rules
+
+- The player MUST answer every question.
+- The player cannot skip a question.
+- Both correct and incorrect answers count as completed questions.
+- An incorrect answer must not prevent progression.
+- Every checkpoint must be attended.
+- Once a question is answered, it must not appear again.
+- The player can proceed only after submitting an answer.
+- The player cannot bypass checkpoints by jumping over them or using shortcuts.
+
+In PLAY GAME mode, checkpoints must activate normally but must not display SQL questions.
+
+---
+
+# 8. QUESTION POPUP UI AND ANIMATIONS
+
+Design the question interface with a premium pirate-themed visual appearance.
+
+The popup must:
+
+- Appear smoothly when a checkpoint is reached.
+- Use a subtle fade-in animation.
+- Include a slight zoom or slide effect.
+- Have a translucent dark background overlay.
+- Include a polished wooden or parchment-style question panel.
+- Display the question clearly.
+- Display four answer options as attractive interactive buttons.
+- Provide smooth hover and click effects.
+- Show green feedback for correct answers.
+- Show red feedback for incorrect answers.
+- Show the correct answer and a short explanation.
+- Disappear smoothly after the player continues.
+
+### Animation timing
+
+Recommended duration: 0.5–1 second.
+
+The popup must be readable and must not unnecessarily cover the entire game.
+
+Pause the player and world hazards while a question is displayed.
+
+---
+
+# 9. SQL QUESTION BANK – EXACTLY 30 QUESTIONS
+
+Use the following 30 questions.
+
+Do not replace them with random questions.
+
+Do not change their correct answers.
+
+Each question must appear at its corresponding checkpoint.
+
+## WORLD 1 – EASY SQL QUESTIONS
+
+### Question 1
+What does SQL stand for?
+
+A. Structured Query Language
+B. Simple Question Language
+C. Standard Quick Language
+D. Sequential Query Logic
+
+Correct Answer: A
+
+### Question 2
+Which SQL command is used to retrieve data from a table?
+
+A. GET
+B. SELECT
+C. FETCH
+D. OPEN
+
+Correct Answer: B
+
+### Question 3
+Which command is used to insert new records into a table?
+
+A. ADD
+B. UPDATE
+C. INSERT
+D. CREATE
+
+Correct Answer: C
+
+### Question 4
+Which SQL clause is used to filter records?
+
+A. ORDER BY
+B. WHERE
+C. GROUP BY
+D. SELECT
+
+Correct Answer: B
+
+### Question 5
+Which command is used to remove a table completely?
+
+A. DELETE
+B. REMOVE
+C. DROP
+D. CLEAR
+
+Correct Answer: C
+
+### Question 6
+Which SQL keyword is used to sort records in ascending order?
+
+A. ASC
+B. DESC
+C. SORT
+D. ORDER
+
+Correct Answer: A
+
+### Question 7
+Which function counts the number of records?
+
+A. SUM()
+B. COUNT()
+C. TOTAL()
+D. NUMBER()
+
+Correct Answer: B
+
+### Question 8
+Which command is used to modify existing records?
+
+A. CHANGE
+B. MODIFY
+C. UPDATE
+D. ALTER
+
+Correct Answer: C
+
+### Question 9
+Which operator is used to check multiple possible values?
+
+A. BETWEEN
+B. IN
+C. LIKE
+D. IS
+
+Correct Answer: B
+
+### Question 10
+Which SQL statement retrieves all columns from the Employee table?
+
+A. SELECT ALL FROM Employee;
+B. SELECT * FROM Employee;
+C. GET * FROM Employee;
+D. SHOW Employee;
+
+Correct Answer: B
+
+---
+
+## WORLD 2 – MEDIUM SQL QUESTIONS
+
+### Question 11
+Which clause is used to group rows with the same values?
+
+A. ORDER BY
+B. GROUP BY
+C. WHERE
+D. DISTINCT
+
+Correct Answer: B
+
+### Question 12
+Which function returns the highest value in a column?
+
+A. MIN()
+B. COUNT()
+C. MAX()
+D. TOP()
+
+Correct Answer: C
+
+### Question 13
+Which SQL clause filters grouped records?
+
+A. WHERE
+B. HAVING
+C. ORDER BY
+D. DISTINCT
+
+Correct Answer: B
+
+### Question 14
+What is the purpose of a PRIMARY KEY?
+
+A. Allows duplicate values
+B. Uniquely identifies each record
+C. Sorts records automatically
+D. Deletes duplicate records
+
+Correct Answer: B
+
+### Question 15
+Which JOIN returns only matching records from both tables?
+
+A. LEFT JOIN
+B. RIGHT JOIN
+C. INNER JOIN
+D. FULL JOIN
+
+Correct Answer: C
+
+### Question 16
+Which constraint prevents NULL values in a column?
+
+A. UNIQUE
+B. DEFAULT
+C. NOT NULL
+D. CHECK
+
+Correct Answer: C
+
+### Question 17
+What does DISTINCT do in SQL?
+
+A. Sorts records
+B. Removes duplicate values from the result
+C. Deletes duplicate records permanently
+D. Counts records
+
+Correct Answer: B
+
+### Question 18
+Which operator is used to search for a specific pattern?
+
+A. IN
+B. BETWEEN
+C. LIKE
+D. EXISTS
+
+Correct Answer: C
+
+### Question 19
+Which command modifies the structure of an existing table?
+
+A. UPDATE
+B. ALTER
+C. INSERT
+D. SELECT
+
+Correct Answer: B
+
+### Question 20
+What does a FOREIGN KEY do?
+
+A. Uniquely identifies every table
+B. Connects tables using a referenced key
+C. Deletes all duplicate records
+D. Sorts data automatically
+
+Correct Answer: B
+
+---
+
+## WORLD 3 – DIFFICULT SQL QUESTIONS
+
+### Question 21
+Which SQL query retrieves employees earning more than the average salary?
+
+A. SELECT * FROM Employee WHERE salary > AVG(salary);
+
+B. SELECT * FROM Employee WHERE salary > (SELECT AVG(salary) FROM Employee);
+
+C. SELECT AVG(salary) FROM Employee;
+
+D. SELECT * FROM Employee HAVING salary > AVG(salary);
+
+Correct Answer: B
+
+### Question 22
+Which JOIN returns all records from the left table and matching records from the right table?
+
+A. INNER JOIN
+B. RIGHT JOIN
+C. LEFT JOIN
+D. CROSS JOIN
+
+Correct Answer: C
+
+### Question 23
+Which query finds the second-highest salary?
+
+A. SELECT MAX(salary) FROM Employee;
+
+B. SELECT MIN(salary) FROM Employee;
+
+C. SELECT MAX(salary) FROM Employee WHERE salary < (SELECT MAX(salary) FROM Employee);
+
+D. SELECT salary FROM Employee ORDER BY salary ASC;
+
+Correct Answer: C
+
+### Question 24
+What is the result of using COUNT(*) in SQL?
+
+A. Counts only non-NULL values in one column
+B. Counts all rows
+C. Counts only duplicate rows
+D. Counts only unique rows
+
+Correct Answer: B
+
+### Question 25
+Which SQL operator checks whether a subquery returns at least one row?
+
+A. IN
+B. EXISTS
+C. LIKE
+D. BETWEEN
+
+Correct Answer: B
+
+### Question 26
+What is the purpose of UNION?
+
+A. Combines results of two queries and removes duplicates
+B. Joins two tables using a foreign key
+C. Deletes duplicate records from a table
+D. Combines columns from two tables
+
+Correct Answer: A
+
+### Question 27
+Which query retrieves employees whose names start with 'A'?
+
+A. SELECT * FROM Employee WHERE name LIKE '%A';
+
+B. SELECT * FROM Employee WHERE name LIKE 'A%';
+
+C. SELECT * FROM Employee WHERE name = '%A';
+
+D. SELECT * FROM Employee WHERE name LIKE '_A';
+
+Correct Answer: B
+
+### Question 28
+Which SQL clause is executed logically before SELECT when processing a basic query?
+
+A. ORDER BY
+B. WHERE
+C. LIMIT
+D. DISTINCT
+
+Correct Answer: B
+
+### Question 29
+Which query retrieves departments having more than 5 employees?
+
+A. SELECT department FROM Employee WHERE COUNT(*) > 5 GROUP BY department;
+
+B. SELECT department FROM Employee GROUP BY department HAVING COUNT(*) > 5;
+
+C. SELECT department FROM Employee ORDER BY COUNT(*) > 5;
+
+D. SELECT department FROM Employee HAVING COUNT(*) > 5;
+
+Correct Answer: B
+
+### Question 30
+What is the main difference between DELETE and TRUNCATE?
+
+A. Both delete the entire database
+
+B. DELETE removes selected rows or all rows; TRUNCATE removes all rows from a table
+
+C. TRUNCATE deletes a table structure; DELETE modifies columns
+
+D. DELETE and TRUNCATE are exactly the same
+
+Correct Answer: B
+
+---
+
+# 10. DIAMOND COLLECTION SYSTEM
+
+Introduce collectible diamonds throughout all three worlds.
+
+### Requirements
+
+- Place diamonds at selected locations on the game maps.
+- Place some diamonds on platforms.
+- Place some diamonds near jumping sections.
+- Place some diamonds in hidden or challenging locations.
+- Make diamonds visually attractive with glowing effects.
+- Add floating or rotating animations.
+- Play a collection sound when Captain Meow touches a diamond.
+- Remove the diamond from the map after collection.
+- Prevent collecting the same diamond more than once.
+
+### Diamond counter
+
+Display the collected diamond count in the game HUD.
+
+Example:
+
+DIAMONDS: 08
+
+At the end of the game, display:
+
+- Total diamonds collected.
+- Total diamonds available.
+- Diamond collection percentage.
+
+Track diamonds across all three worlds.
+
+Diamond collection must be independent of the SQL question scoring system.
+
+---
+
+# 11. SHOOTING AND OBSTACLE MECHANICS
+
+Implement a functional shooting system.
+
+Requirements:
+
+- Captain Meow can shoot using the assigned control.
+- Create suitable projectile animations.
+- Include pirate-themed enemies and interactive obstacles.
+- Add hit detection and collision handling.
+- Provide shooting sound effects.
+- Make shooting responsive.
+- Ensure projectiles do not continue indefinitely.
+- Do not allow shooting to interrupt checkpoint question interactions.
+
+Add appropriate shooting and enemy difficulty across the three worlds.
+
+---
+
+# 12. WORLD COMPLETION AND CINEMATIC TRANSITIONS
+
+Do not immediately load the next world after the 10th checkpoint.
+
+Create cinematic transitions.
+
+## WORLD 1 TO WORLD 2
+
+1. Player completes the 10th checkpoint.
+2. Display a world completion animation.
+3. Show Captain Meow celebrating.
+4. Gradually fade out the existing environment.
+5. Display a cinematic camera or parallax transition.
+6. Show:
+
+WORLD 1 COMPLETED!
+
+NEXT DESTINATION:
+
+PIRATE JUNGLE
+
+7. Show a beautiful preview of World 2.
+8. Display a Continue to World 2 button.
+9. On clicking Continue, load the World 2 map.
+
+## WORLD 2 TO WORLD 3
+
+Follow the same cinematic approach.
+
+Display:
+
+WORLD 2 COMPLETED!
+
+FINAL DESTINATION:
+
+PIRATE TREASURE FORTRESS
+
+Show a preview of the final world.
+
+## FINAL WORLD COMPLETION
+
+After completing all 30 questions in SQL QUEST mode, display a final victory cinematic.
+
+Show Captain Meow celebrating with treasure, diamonds and pirate-themed victory effects.
+
+In PLAY GAME mode, trigger the final cinematic after reaching the final world destination.
+
+Make the transitions visually impressive, smooth and memorable.
+
+---
+
+# 13. GAME HUD AND UI DESIGN
+
+Create a clean and premium pirate-themed game interface.
+
+Display during gameplay:
+
+- Captain Meow character.
+- Current world name.
+- Checkpoint progress (e.g. 01/10).
+- Overall progress (e.g. 01/30 in SQL QUEST).
+- Diamond counter.
+- Game timer.
+- Shooting ammunition counter, if ammunition is implemented.
+- Pause button.
+- Sound control.
+
+The question popup should follow the same visual design language as the attached claw game UI references.
+
+Maintain readability and avoid unnecessary interface clutter.
+
+---
+
+# 14. GAME TIMER
+
+- Start the timer when the player begins actual gameplay.
+- Continue timing while moving through the worlds.
+- Preserve the timer during world transitions.
+- Do not reset the timer between worlds.
+- Pause the timer when the game is paused.
+- Stop the timer after completing the game.
+- Display final completion time.
+
+Use accurate elapsed-time tracking rather than relying on rendered frame counts.
+
+---
+
+# 15. FINAL GAME RESULTS SCREEN – SQL QUEST MODE
+
+After completing all three worlds and all 30 questions, display a professional results screen.
+
+### Main results
+
+- Total SQL questions: 30.
+- Correct answers: X/30.
+- Incorrect answers: X/30.
+- Total time taken.
+- Total diamonds collected.
+- Total diamonds available.
+- Diamond collection percentage.
+
+### Example
+
+PYRATE SQL QUEST COMPLETED!
+
+Congratulations, Captain!
+
+SQL KNOWLEDGE:
+
+24 / 30 CORRECT
+
+Incorrect Answers:
+
+6
+
+TOTAL TIME:
+
+12 Minutes 35 Seconds
+
+DIAMONDS COLLECTED:
+
+18 / 25
+
+ACCURACY:
+
+80%
+
+### Additional features
+
+- Show a special trophy or victory animation.
+- Display all three completed worlds.
+- Display the number of checkpoints completed.
+- Display a Restart Game button.
+- Display a Play Again option.
+
+The player must not reach the final results screen without completing all 30 checkpoints and answering all 30 questions.
+
+# PLAY GAME MODE RESULTS
+
+For normal arcade mode, display:
+
+- Total worlds completed.
+- Total diamonds collected.
+- Total diamonds available.
+- Total completion time.
+- Final victory animation.
+
+Do not display SQL scores or quiz-related statistics in this mode.
+
+---
+
+# 16. GAME SAVE AND PROGRESS
+
+Use browser localStorage for local game progress where appropriate.
+
+Save:
+
+- Player name in SQL QUEST mode.
+- Selected game mode.
+- Current world.
+- Checkpoint progress.
+- Answers submitted.
+- Correct answer count.
+- Diamond collection.
+- Elapsed game time.
+
+Ensure refreshing the browser does not unexpectedly destroy the player's progress.
+
+Provide an option to restart the game from the beginning.
+
+Keep SQL QUEST and PLAY GAME progress separate.
+
+Do not use Supabase, multiplayer systems or external backend services.
+
+This is a standalone single-player game.
+
+---
+
+# 17. TECHNICAL DEVELOPMENT REQUIREMENTS
+
+Develop a fully functional 2D game.
+
+Recommended technologies:
+
+- HTML5.
+- CSS3.
+- JavaScript or TypeScript.
+- Canvas or a suitable 2D game framework.
+
+Choose the best architecture for smooth 2D gameplay.
+
+### Technical requirements
+
+- Smooth 2D movement.
+- Proper collision detection.
+- Gravity and jumping physics.
+- Stable platform interactions.
+- Smooth camera movement.
+- Character animations.
+- Checkpoint detection.
+- Question progression.
+- Diamond collection.
+- Shooting mechanics.
+- Game timer.
+- World transitions.
+- Score tracking.
+- Local progress storage.
+- Responsive UI.
+
+Use modular and maintainable code.
+
+Do not put the entire game into one giant JavaScript file.
+
+Use shared reusable systems for all three worlds.
+
+---
+
+# 18. TESTING AND QUALITY ASSURANCE
+
+Before declaring the project complete, test all gameplay functionality.
+
+Verify:
+
+1. Both game modes open correctly.
+2. Captain Meow's movements work correctly.
+3. Jumping and falling work properly.
+4. Shooting works.
+5. Character collision detection is accurate.
+6. Every checkpoint activates correctly.
+7. Every question appears in the correct order.
+8. All 30 SQL questions are included.
+9. Correct answers are validated accurately.
+10. Incorrect answers do not block progression.
+11. No checkpoint or question can be skipped.
+12. Diamonds are collected and counted correctly.
+13. World 1 transitions to World 2 correctly.
+14. World 2 transitions to World 3 correctly.
+15. The timer continues across all three worlds.
+16. Final score is accurate.
+17. Final time is accurate.
+18. Restart functionality works.
+19. PLAY GAME mode does not display SQL questions.
+20. SQL QUEST mode displays all questions correctly.
+21. No major console errors occur.
+
+Test both modes from beginning to end.
+
+---
+
+# 19. FINAL DELIVERY AND NETLIFY DEPLOYMENT
+
+Deliver:
+
+1. Complete playable game.
+2. Complete source code.
+3. All required image and animation assets.
+4. Organized project folder.
+5. Instructions to run locally.
+6. Instructions to build the production version.
+7. Netlify drag-and-drop deployment instructions.
+
+The game must be playable by simply opening the deployed Netlify URL.
+
+No separate server or database should be required.
+
+---
+
+# 20. FINAL INSTRUCTIONS
+
+Think and work like a professional game development studio.
+
+Prioritize:
+
+1. Gameplay functionality.
+2. Captain Meow character accuracy.
+3. Level design based on my original map.
+4. Premium pirate-themed visuals.
+5. Smooth animations.
+6. Excellent question popup experience.
+7. Cinematic transitions between worlds.
+8. Accurate scoring and timer.
+9. Reliable game performance.
+10. Consistent visual quality across all three worlds.
+
+Do not simplify the game into a basic platformer.
+
+Do not omit any of the 30 SQL questions.
+
+Do not replace Captain Meow with another character.
+
+Do not create placeholder maps when the supplied map references are available.
+
+Do not build all three worlds simultaneously before testing World 1.
+
+First analyse all attached images and the complete requirements.
+
+Then plan the game architecture and development approach.
+
+Start by implementing World 1 completely. Test and fix it before proceeding to World 2 and World 3.
+
+Build the complete PYRATE SQL QUEST experience, not just a visual demonstration.
